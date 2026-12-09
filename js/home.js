@@ -78,3 +78,4 @@ async function iniciarPortada() {
 }
 
 iniciarPortada();
+// Feature: vista principal Home
