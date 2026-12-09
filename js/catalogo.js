@@ -133,3 +133,4 @@ filtros.addEventListener("submit", evento => evento.preventDefault());
 filtros.addEventListener("reset", () => setTimeout(mostrarLibros, 0));
 
 iniciarCatalogo();
+// Feature: catalogo y filtros de libros
