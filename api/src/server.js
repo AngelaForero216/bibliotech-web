@@ -30,3 +30,4 @@ app.use((req, res) => {
 app.listen(PORT, () => {
   console.log(`API de BiblioTech en http://localhost:${PORT}/api/libros`);
 });
+// Feature: API REST de libros
