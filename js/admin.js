@@ -149,3 +149,4 @@ document.querySelector("#cuerpo-admin").addEventListener("click", async evento =
 document.querySelector("#buscar-admin").addEventListener("input", pintarTabla);
 
 iniciarAdmin();
+// Feature: panel de administracion
